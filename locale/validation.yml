@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute trebuie să fie adevărat (true) sau fals (false).'
   distinct: ':attribute are o valoare duplicată.'
   exists: 'Valoarea selectată pentru :attribute este nevalidă.'
+  file_too_large: ':attribute este prea mare.'
+  file_upload_failed: ':attribute nu s-a putut încărca.'
   filled: ':attribute este obligatoriu.'
   in: 'Valoarea selectată pentru :attribute este nevalidă.'
   not_in: 'Valoarea selectată :attribute este nevalidă.'
